@@ -1,0 +1,43 @@
+{
+	"name": "vox-styled-reels",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"packageManager": "pnpm@10.13.1",
+	"scripts": {
+		"prepare": "git config core.hooksPath .githooks",
+		"sync-config": "tsx scripts/sync-config.ts",
+		"audio": "pnpm sync-config && tsx scripts/generate-audio.ts",
+		"validate": "tsx scripts/validate-cards.ts",
+		"issue-to-cards": "tsx scripts/issue-to-cards.ts",
+		"deck-to-issues": "tsx scripts/deck-to-issues.ts",
+		"issue-progress": "tsx scripts/issue-progress.ts",
+		"render": "pnpm sync-config && tsx scripts/render.ts",
+		"still": "pnpm sync-config && tsx scripts/still.ts",
+		"studio": "pnpm sync-config && remotion studio remotion/index.ts",
+		"worker:deploy": "wrangler deploy --config worker/wrangler.toml",
+		"worker:secret": "wrangler secret put AUTH_TOKEN --config worker/wrangler.toml",
+		"worker:dev": "wrangler dev --config worker/wrangler.toml",
+		"worker:tail": "wrangler tail --config worker/wrangler.toml",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@remotion/bundler": "^4.0.484",
+		"@remotion/cli": "^4.0.484",
+		"@remotion/google-fonts": "4.0.484",
+		"@remotion/renderer": "^4.0.484",
+		"msedge-tts": "^2.0.6",
+		"react": "^19.2.7",
+		"react-dom": "^19.2.7",
+		"remotion": "^4.0.484",
+		"zod": "^3.23.8"
+	},
+	"devDependencies": {
+		"@types/node": "^22.0.0",
+		"@types/react": "^19.0.0",
+		"@types/react-dom": "^19.0.0",
+		"tsx": "^4.19.0",
+		"typescript": "^5.6.0",
+		"vitest": "^2.1.0"
+	}
+}
