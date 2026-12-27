@@ -14,7 +14,7 @@ jobs:
       - name: Instalar dependencias
         run: npm install
       - name: Renderizar video
-        run: npx remotion render src/index.ts VoxReel out/video.mp4 --props=cards/nancy-wake.json
+        run: npx remotion render remotion/index.ts VoxReel out/video.mp4 --props=cards/nancy-wake.json
       - name: Subir video como artefacto
         uses: actions/upload-artifact@v4
         with:
