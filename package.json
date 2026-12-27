@@ -22,14 +22,14 @@
 		"test": "vitest run"
 	},
 	"dependencies": {
-		"@remotion/bundler": "^4.0.484",
-		"@remotion/cli": "^4.0.484",
+		"@remotion/bundler": "4.0.484",
+		"@remotion/cli": "4.0.484",
 		"@remotion/google-fonts": "4.0.484",
-		"@remotion/renderer": "^4.0.484",
+		"@remotion/renderer": "4.0.484",
 		"msedge-tts": "^2.0.6",
 		"react": "^19.2.7",
 		"react-dom": "^19.2.7",
-		"remotion": "^4.0.484",
+		"remotion": "4.0.484",
 		"zod": "^3.23.8"
 	},
 	"devDependencies": {
