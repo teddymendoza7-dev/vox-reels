@@ -1,4 +1,4 @@
-name: Render Vox Reel
+Fname: Render Vox Reel
 
 on:
   workflow_dispatch:
@@ -19,7 +19,7 @@ jobs:
       - name: Instalar dependencias
         run: npm install
       - name: Renderizar video
-        run: npx remotion render src/index.ts VoxReel out/video.mp4 --props=${{ github.event.inputs.card_json }}
+        run:        run: npx remotion render src/index.ts VoxReel out/video.mp4 --props=cards/nancy-wake.json
       - name: Subir video como artefacto
         uses: actions/upload-artifact@v4
         with:
